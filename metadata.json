@@ -1,0 +1,5 @@
+{
+  "name": "PDF Chunk & Extract",
+  "description": "A powerful client-side utility to split large PDF files into manageable chunks or extract raw text and images for use with AI models like Gemini.",
+  "requestFramePermissions": []
+}
